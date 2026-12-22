@@ -1,16 +1,16 @@
-﻿Tool_ID,Tool_Name,NIST_Domain,Vendor,Managed_Service_Scope,Licenses_Purchased,Licenses_Active,Licenses_Inactive, Annual_Cost_USD , Active Renewal Cost ,Renewal_Date,CMDB_Status,MITRE_Techniques_Covered,Coverage_Maturity_Score
-SEC-01,CrowdStrike Falcon,Protect,CrowdStrike,OTO-Managed,50000,48500,1500,"12,50,000",,30-06-2027,Verified,T1059;T1055;T1486;T1003;T1078,3
-SEC-02,Legacy Symantec EPP,Protect,Broadcom,OTO-Managed,50000,12000,38000,"6,80,000",,15-03-2027,Partial_Match,T1059;T1055;T1486,2
-SEC-03,Proofpoint Email Protection,Protect,Proofpoint,OTO-Managed,55000,53000,2000,"8,20,000",,30-09-2027,Verified,T1566.001;T1566.002;T1204,3
-SEC-04,Microsoft Defender for Office,Protect,Microsoft,Internal-Oversight,55000,18000,37000,"4,10,000",,30-04-2027,Verified,T1566.001;T1566.002,2
-SEC-05,Splunk Enterprise Security,Detect,Cisco/Splunk,OTO-Managed,1000,950,50,"18,50,000",,30-11-2027,Verified,T1078;T1021;T1048;T1110;T1567,2
-SEC-06,Legacy QRadar SIEM,Detect,IBM,OTO-Managed,1000,150,850,"7,90,000",,28-02-2027,Orphaned_Record,T1078;T1110,1
-SEC-07,Okta Workforce Identity,Protect,Okta,OTO-Managed,55000,54200,800,"11,00,000",,31-08-2027,Verified,T1078;T1110;T1556,3
-SEC-08,SailPoint IdentityIQ,Govern,SailPoint,OTO-Managed,55000,49000,6000,"9,20,000",,15-10-2027,Verified,T1078;T1098;T1136,3
-SEC-09,Qualys VMDR,Identify,Qualys,OTO-Managed,40000,38500,1500,"5,40,000",,31-07-2027,Verified,T1190;T1210;T1068,2
-SEC-10,Tenable Nessus Pro,Identify,Tenable,Internal-Oversight,10000,2100,7900,"2,90,000",,31-03-2027,Partial_Match,T1190;T1068,2
-SEC-11,Zscaler Internet Access,Protect,Zscaler,OTO-Managed,55000,53800,1200,"13,50,000",,15-12-2027,Verified,T1071;T1105;T1567;T1048,3
-SEC-12,Legacy BlueCoat Proxy,Protect,Broadcom,OTO-Managed,55000,4500,50500,"5,20,000",,15-02-2027,Orphaned_Record,T1071;T1105,1
-SEC-13,Palo Alto Cortex XSOAR,Respond,Palo Alto,OTO-Managed,250,230,20,"6,10,000",,31-05-2027,Verified,T1059;T1078;T1486;T1566.001,3
-SEC-14,Veeam Backup & Replication,Recover,Veeam,OTO-Managed,5000,4800,200,"4,50,000",,15-09-2027,Verified,T1486;T1490,3
-SEC-15,Legacy Tape Vaulting Suite,Recover,Veritas,Internal-Oversight,5000,900,4100,"3,10,000",,01-03-2027,Orphaned_Record,T1486,1
+﻿Tool_ID,Tool_Name,NIST_Domain,Vendor,Managed_Service_Scope,Licenses_Purchased,Licenses_Active,Licenses_Inactive, Annual_Cost_USD ,Renewal_Date,CMDB_Status,MITRE_Techniques_Covered,Coverage_Maturity_Score
+SEC-01,CrowdStrike Falcon,Protect,CrowdStrike,OTO-Managed,50000,48500,1500,"12,50,000",30-06-2027,Verified,T1059;T1055;T1486;T1003;T1078,3
+SEC-02,Legacy Symantec EPP,Protect,Broadcom,OTO-Managed,50000,12000,38000,"6,80,000",15-03-2027,Partial_Match,T1059;T1055;T1486,2
+SEC-03,Proofpoint Email Protection,Protect,Proofpoint,OTO-Managed,55000,53000,2000,"8,20,000",30-09-2027,Verified,T1566.001;T1566.002;T1204,3
+SEC-04,Microsoft Defender for Office,Protect,Microsoft,Internal-Oversight,55000,18000,37000,"4,10,000",30-04-2027,Verified,T1566.001;T1566.002,2
+SEC-05,Splunk Enterprise Security,Detect,Cisco/Splunk,OTO-Managed,1000,950,50,"18,50,000",30-11-2027,Verified,T1078;T1021;T1048;T1110;T1567,2
+SEC-06,Legacy QRadar SIEM,Detect,IBM,OTO-Managed,1000,150,850,"7,90,000",28-02-2027,Orphaned_Record,T1078;T1110,1
+SEC-07,Okta Workforce Identity,Protect,Okta,OTO-Managed,55000,54200,800,"11,00,000",31-08-2027,Verified,T1078;T1110;T1556,3
+SEC-08,SailPoint IdentityIQ,Govern,SailPoint,OTO-Managed,55000,49000,6000,"9,20,000",15-10-2027,Verified,T1078;T1098;T1136,3
+SEC-09,Qualys VMDR,Identify,Qualys,OTO-Managed,40000,38500,1500,"5,40,000",31-07-2027,Verified,T1190;T1210;T1068,2
+SEC-10,Tenable Nessus Pro,Identify,Tenable,Internal-Oversight,10000,2100,7900,"2,90,000",31-03-2027,Partial_Match,T1190;T1068,2
+SEC-11,Zscaler Internet Access,Protect,Zscaler,OTO-Managed,55000,53800,1200,"13,50,000",15-12-2027,Verified,T1071;T1105;T1567;T1048,3
+SEC-12,Legacy BlueCoat Proxy,Protect,Broadcom,OTO-Managed,55000,4500,50500,"5,20,000",15-02-2027,Orphaned_Record,T1071;T1105,1
+SEC-13,Palo Alto Cortex XSOAR,Respond,Palo Alto,OTO-Managed,250,230,20,"6,10,000",31-05-2027,Verified,T1059;T1078;T1486;T1566.001,3
+SEC-14,Veeam Backup & Replication,Recover,Veeam,OTO-Managed,5000,4800,200,"4,50,000",15-09-2027,Verified,T1486;T1490,3
+SEC-15,Legacy Tape Vaulting Suite,Recover,Veritas,Internal-Oversight,5000,900,4100,"3,10,000",01-03-2027,Orphaned_Record,T1486,1
